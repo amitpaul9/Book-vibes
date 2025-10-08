@@ -1,11 +1,19 @@
 import React from "react";
+import { NavLink } from "react-router";
+import "./Navbar.css";
 
 const Navbar = () => {
   const Link = (
     <>
-      <li className="m-2">Home</li>
-      <li className="m-2">Listed Books</li>
-      <li className="m-2">Pages to Read</li>
+      <NavLink to="/">
+        <li className="m-2">Home</li>
+      </NavLink>
+      <NavLink to="/wishlist">
+        <li className="m-2">Wishlisted Books</li>
+      </NavLink>
+      <NavLink to="/booklissst">
+        <li className="m-2">Pages to Read</li>
+      </NavLink>
     </>
   );
   return (
@@ -37,7 +45,7 @@ const Navbar = () => {
               {Link}
             </ul>
           </div>
-          <a className="text-2xl font-bold">Book Vibes</a>
+          <NavLink className="text-2xl font-bold">Book Vibes</NavLink>
         </div>
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">{Link}</ul>
